@@ -1,0 +1,14 @@
+{
+  "keys": [
+    {
+      "kid": "release-20261002T123436Z",
+      "alg": "ES384",
+      "use": "release",
+      "fingerprint": "sha384:38eb176ee32fc5163210567e02049911fadbecb762149ebea8da9d1b0b82025e6365a130b2cc089dfa5a88aec8ed6a48",
+      "status": "current",
+      "created": "2026-10-02",
+      "retired": null,
+      "revoked": null
+    }
+  ]
+}
