@@ -6,6 +6,13 @@
       "tar_sha384": "dd2c7bcd6aeb501475aa7990b9cd94df9d9789913028d2d94897f1eb6e4fe89c6752728420fb40429da8008be16e0d60",
       "kid": "release-20261002T123436Z",
       "fingerprint": "sha384:38eb176ee32fc5163210567e02049911fadbecb762149ebea8da9d1b0b82025e6365a130b2cc089dfa5a88aec8ed6a48"
+    },
+    {
+      "version": "0.4.10",
+      "date": "2026-12-19",
+      "tar_sha384": "b5308947c40ccc7d2c18a940e8dc4bf1cfd72f773cd51481de8ddef80173b8a1e5927bcf0b4e4f9fc6aebc6d2b057d8f",
+      "kid": "release-20261002T123436Z",
+      "fingerprint": "sha384:38eb176ee32fc5163210567e02049911fadbecb762149ebea8da9d1b0b82025e6365a130b2cc089dfa5a88aec8ed6a48"
     }
   ]
 }
